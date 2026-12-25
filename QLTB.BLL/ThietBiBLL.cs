@@ -26,6 +26,12 @@ namespace QLTB.BLL
             HangSo.ThietBiDangSua
         };
 
+        public List<ThietBiDTO> KiemKe(string maPhong)
+        {
+            PhienDangNhap.KiemTraQTV();
+            return TimKiem("", null, maPhong, null, false, null);
+        }
+
         public List<LoaiThietBiDTO> LayLoai()
         {
             return loaiDAL.LayTatCa();

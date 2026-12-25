@@ -114,15 +114,15 @@
             this.mnuBaoHong.Name = "mnuBaoHong";
             this.mnuBaoHong.Size = new System.Drawing.Size(449, 44);
             this.mnuBaoHong.Text = "Ghi nhận báo hỏng";
-            this.mnuBaoHong.Click += new System.EventHandler(this.mnuChuaLam_Click);
+            this.mnuBaoHong.Click += new System.EventHandler(this.mnuBaoHong_Click);
             this.mnuPhieuSuaChua.Name = "mnuPhieuSuaChua";
             this.mnuPhieuSuaChua.Size = new System.Drawing.Size(449, 44);
             this.mnuPhieuSuaChua.Text = "Phiếu báo hỏng và sửa chữa";
-            this.mnuPhieuSuaChua.Click += new System.EventHandler(this.mnuChuaLam_Click);
+            this.mnuPhieuSuaChua.Click += new System.EventHandler(this.mnuPhieuSuaChua_Click);
             this.mnuTraCuu.Name = "mnuTraCuu";
             this.mnuTraCuu.Size = new System.Drawing.Size(449, 44);
             this.mnuTraCuu.Text = "Tra cứu thiết bị (QR)";
-            this.mnuTraCuu.Click += new System.EventHandler(this.mnuChuaLam_Click);
+            this.mnuTraCuu.Click += new System.EventHandler(this.mnuTraCuu_Click);
             this.mnuBaoCao.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.mnuThongKe,
             this.mnuKiemKe});
@@ -132,11 +132,11 @@
             this.mnuThongKe.Name = "mnuThongKe";
             this.mnuThongKe.Size = new System.Drawing.Size(441, 44);
             this.mnuThongKe.Text = "Thống kê trạng thái thiết bị";
-            this.mnuThongKe.Click += new System.EventHandler(this.mnuChuaLam_Click);
+            this.mnuThongKe.Click += new System.EventHandler(this.mnuThongKe_Click);
             this.mnuKiemKe.Name = "mnuKiemKe";
             this.mnuKiemKe.Size = new System.Drawing.Size(441, 44);
             this.mnuKiemKe.Text = "Biên bản kiểm kê";
-            this.mnuKiemKe.Click += new System.EventHandler(this.mnuChuaLam_Click);
+            this.mnuKiemKe.Click += new System.EventHandler(this.mnuKiemKe_Click);
             this.statusChinh.ImageScalingSize = new System.Drawing.Size(32, 32);
             this.statusChinh.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.lblNguoiDung});

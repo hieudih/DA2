@@ -89,10 +89,29 @@ namespace QLTB.GUI
             Close();
         }
 
-        private void mnuChuaLam_Click(object sender, EventArgs e)
+        private void mnuBaoHong_Click(object sender, EventArgs e)
         {
-            MessageBox.Show("Chức năng đang được xây dựng", "Thông báo",
-                MessageBoxButtons.OK, MessageBoxIcon.Information);
+            MoForm(new frmBaoHong());
+        }
+
+        private void mnuPhieuSuaChua_Click(object sender, EventArgs e)
+        {
+            MoForm(new frmPhieuSuaChua());
+        }
+
+        private void mnuTraCuu_Click(object sender, EventArgs e)
+        {
+            MoForm(new frmTraCuuQR());
+        }
+
+        private void mnuThongKe_Click(object sender, EventArgs e)
+        {
+            MoForm(new frmBaoCao(true));
+        }
+
+        private void mnuKiemKe_Click(object sender, EventArgs e)
+        {
+            MoForm(new frmBaoCao(false));
         }
 
         private void lblChaoMung_Click(object sender, EventArgs e)
