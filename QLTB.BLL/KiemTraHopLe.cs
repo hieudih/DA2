@@ -19,6 +19,16 @@ namespace QLTB.BLL
         private static readonly Regex MauHoTen = new Regex(@"^[\p{L}\p{M} ]+$");
         private static readonly Regex MauTenDangNhap = new Regex(@"^[A-Za-z0-9._]{4,30}$");
         private static readonly Regex MauMaPhong = new Regex(@"^[A-Za-z0-9-]{2,5}$");
+        private static readonly Regex MauMaThietBi = new Regex(@"^(?:TB)?(\d{1,9})$", RegexOptions.IgnoreCase);
+
+        public static int? DocMaThietBi(string ma)
+        {
+            Match khop = MauMaThietBi.Match(ChuanHoa(ma));
+            int so;
+            if (khop.Success && int.TryParse(khop.Groups[1].Value, out so))
+                return so;
+            return null;
+        }
 
         public static bool HoTenDungDoDai(string hoTen)
         {

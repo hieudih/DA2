@@ -11,5 +11,8 @@ namespace QLTB.DTO
         public DateTime? NgayHoanThanh { get; set; }
         public string NoiDung { get; set; }
         public string KetQua { get; set; }
+
+        public int LanThu { get; set; }
+        public string TenKTV { get; set; }
     }
 }

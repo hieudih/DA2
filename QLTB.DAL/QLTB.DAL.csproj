@@ -49,6 +49,7 @@
     <Compile Include="PhongMayDAL.cs" />
     <Compile Include="DbHelper.cs" />
     <Compile Include="NguoiDungDAL.cs" />
+    <Compile Include="PhieuBaoHongDAL.cs" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\QLTB.DTO\QLTB.DTO.csproj">

@@ -50,6 +50,7 @@
     <Compile Include="NghiepVuException.cs" />
     <Compile Include="PhienDangNhap.cs" />
     <Compile Include="TaiKhoanBLL.cs" />
+    <Compile Include="SuCoBLL.cs" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\QLTB.DAL\QLTB.DAL.csproj">

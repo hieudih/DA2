@@ -1,0 +1,35 @@
+﻿QUẢN LÝ THIẾT BỊ PHÒNG MÁY THỰC HÀNH - BẢN CHẠY THỬ
+Đồ án học phần 2, mã đề 8141551, lớp K4718-CNTT1
+
+CÁCH CHẠY
+1. Nhấp chuột phải vào tệp zip, chọn Extract All để giải nén.
+2. Mở thư mục vừa giải nén, nhấp đúp ChayThu.bat.
+3. Nếu Windows hiện "Windows protected your PC", chọn More info, rồi Run anyway.
+   Cảnh báo này xuất hiện vì phần mềm của sinh viên chưa có chữ ký số.
+
+Chương trình tự tìm SQL Server trên máy, tạo cơ sở dữ liệu mẫu và mở phần mềm.
+
+YÊU CẦU
+- Windows 10 hoặc 11, .NET Framework 4.8.
+- SQL Server 2016 trở lên, bản Express hoặc LocalDB đều được.
+  Máy đã cài Visual Studio thường có sẵn LocalDB.
+
+TÀI KHOẢN
+- Quản trị viên: admin / Admin@123
+- Kỹ thuật viên: ktv.binh / Ktv@12345
+- Kỹ thuật viên phải đổi mật khẩu lần đầu: ktv.cuong / Ktv@12345
+- Tài khoản đang bị khóa: ktv.dung / Ktv@12345
+
+GỢI Ý THAO TÁC
+1. Đăng nhập admin, vào Danh mục > Thiết bị, chọn phòng A101 trên cây bên trái.
+2. Vào Sự cố > Ghi nhận báo hỏng, tìm TB0001, nhập mô tả lỗi và ghi nhận.
+3. Đăng xuất, đăng nhập ktv.binh, vào Sự cố > Phiếu báo hỏng và sửa chữa,
+   nhận phiếu vừa tạo và cập nhật kết quả.
+4. Vào Sự cố > Tra cứu thiết bị (QR), nhập TB0001 để xem lịch sử.
+5. Đăng nhập lại admin, vào Báo cáo để xem thống kê và xuất biên bản.
+
+GHI CHÚ
+- Dữ liệu nằm trong cơ sở dữ liệu riêng tên QLThietBiPhongMay_Demo,
+  không ảnh hưởng cơ sở dữ liệu khác trên máy.
+- Muốn làm lại từ đầu: đóng phần mềm, chạy lại ChayThu.bat và gõ T.
+- Khi không cần nữa: xóa cơ sở dữ liệu QLThietBiPhongMay_Demo và thư mục này.

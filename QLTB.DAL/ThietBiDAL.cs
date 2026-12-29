@@ -57,6 +57,29 @@ namespace QLTB.DAL
             return DocDanhSach(dt);
         }
 
+        public List<ThietBiDTO> LayCoTheBaoHong(string maPhong, int? maMay, bool chiCapPhong)
+        {
+            DataTable dt = DbHelper.ExecuteQuery(CauChon +
+                @" JOIN PhongMay p ON p.MaPhong = t.MaPhong
+                   WHERE t.NgayXoa IS NULL AND t.TrangThai = @Tot
+                     AND p.TrangThai <> @PhongNgung
+                     AND (m.MaMay IS NULL OR m.TrangThai <> @MayNgung)
+                     AND NOT EXISTS (SELECT 1 FROM PhieuBaoHong pb
+                                     WHERE pb.MaTB = t.MaTB AND pb.TrangThaiXuLy IN (@ChoXuLy, @DangXuLy))
+                     AND t.MaPhong = @MaPhong
+                     AND (@MaMay IS NULL OR t.MaMay = @MaMay)
+                     AND (@CapPhong = 0 OR t.MaMay IS NULL)" + SapXep,
+                DbHelper.ThamSo("@Tot", HangSo.ThietBiTot),
+                DbHelper.ThamSo("@PhongNgung", HangSo.PhongNgungSuDung),
+                DbHelper.ThamSo("@MayNgung", HangSo.MayNgungSuDung),
+                DbHelper.ThamSo("@ChoXuLy", HangSo.PhieuChoXuLy),
+                DbHelper.ThamSo("@DangXuLy", HangSo.PhieuDangXuLy),
+                DbHelper.ThamSo("@MaPhong", maPhong),
+                DbHelper.ThamSoSo("@MaMay", maMay),
+                DbHelper.ThamSo("@CapPhong", chiCapPhong));
+            return DocDanhSach(dt);
+        }
+
         public ThietBiDTO LayTheoMa(int maTB)
         {
             DataTable dt = DbHelper.ExecuteQuery(CauChon + " WHERE t.MaTB = @MaTB AND t.NgayXoa IS NULL",

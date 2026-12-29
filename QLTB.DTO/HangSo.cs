@@ -29,5 +29,11 @@
         public const int SoPhongToiDa = 20;
         public const int MatKhauToiThieu = 8;
         public const int MatKhauToiDa = 12;
+
+        public const int DoDaiMoTaToiDa = 500;
+        public const int DoDaiNguoiBaoToiDa = 50;
+        public const int DoDaiNoiDungSuaChuaToiDa = 500;
+
+        public const string KetQuaChuyenGiao = "Chuyển giao do khóa tài khoản";
     }
 }
