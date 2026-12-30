@@ -2,11 +2,10 @@
 
 Đồ án học phần 2 · Mã đề **8141551** · Lớp **K4718-CNTT1**  
 Khoa Công nghệ Thông tin, Trường Đại học Công nghiệp Việt – Hung  
-Giảng viên hướng dẫn 
 
 Ứng dụng Windows Forms giúp quản trị viên và kỹ thuật viên theo dõi từng thiết bị theo mã tài sản, phòng và vị trí lắp đặt. Khi một thiết bị được chuyển máy hoặc đưa đi sửa, người dùng có thể tra lại lịch sử bằng mã QR.
 
-**[Báo cáo Word](BaoCao/Bao_cao_DAHP2_8141551.docx)** · [Bảng ca kiểm thử](Test%20case%20phòng%20máy.xlsx) · [Cài đặt](#cài-đặt) · [Chạy thử](#chạy-thử)
+[Bảng ca kiểm thử](Test%20case%20phòng%20máy.xlsx) · [Cài đặt](#cài-đặt) · [Chạy thử](#chạy-thử)
 
 ![Biểu đồ trạng thái thiết bị theo phòng trên dữ liệu mẫu](docs/anh/thong-ke.png)
 
@@ -71,7 +70,6 @@ Các tài khoản dưới đây chỉ dùng với dữ liệu mẫu trên máy t
 | [QLTB.DTO](QLTB.DTO/) | Đối tượng dữ liệu và hằng số |
 | [Database](Database/) | Khởi tạo 9 bảng, tạo dữ liệu mẫu, kiểm tra ràng buộc và đặt lại mật khẩu QTV |
 | [DongGoi](DongGoi/) | Tạo bản chạy thử không cần Visual Studio |
-| [BaoCao](BaoCao/) | Báo cáo Word |
 
 ## Kiểm thử
 
