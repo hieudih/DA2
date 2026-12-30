@@ -2,7 +2,7 @@
 
 Đồ án học phần 2 · Mã đề **8141551** · Lớp **K4718-CNTT1**  
 Khoa Công nghệ Thông tin, Trường Đại học Công nghiệp Việt – Hung  
-Giảng viên hướng dẫn **Ngô Thị Lan**
+Giảng viên hướng dẫn 
 
 Ứng dụng Windows Forms giúp quản trị viên và kỹ thuật viên theo dõi từng thiết bị theo mã tài sản, phòng và vị trí lắp đặt. Khi một thiết bị được chuyển máy hoặc đưa đi sửa, người dùng có thể tra lại lịch sử bằng mã QR.
 
